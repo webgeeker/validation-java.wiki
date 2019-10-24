@@ -1,4 +1,4 @@
-WebGeeker-Validation 是一个强大的 PHP 参数验证器
+WebGeeker-Validation 一个强大的 PHP 参数验证器
 
 用于对API接口的请求参数进行合法性检查。
 
